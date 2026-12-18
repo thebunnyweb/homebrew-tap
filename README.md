@@ -3,8 +3,11 @@
 Homebrew formulas by thebunnyweb.
 
 ```bash
+brew trust --tap thebunnyweb/tap
 brew install thebunnyweb/tap/filemag
 ```
+
+Homebrew 7 and later only install from taps you trust; the first line does that once.
 
 | Formula | What it is |
 | --- | --- |
